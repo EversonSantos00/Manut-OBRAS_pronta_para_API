@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro</title>
+
+    <link
+        rel="stylesheet"
+        href="/html/css/style_cadastro.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <nav class="nav">
+
+            <div class="logo">
+
+                <img
+                    class="logoManut"
+                    src="/html/Img/Manut&OBRA.svg"
+                    alt="Logo Manut&OBRAS">
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="cadastro-section">
+
+            <div class="form-cadastro">
+
+                <h1
+                    class="titulo"
+                    id="tituloCadastro">
+
+                    Cadastro
+
+                </h1>
+
+                <p
+                    class="subtitulo"
+                    id="subtituloCadastro">
+
+                    Preencha os dados.
+
+                </p>
+
+                <!-- ========================================= -->
+                <!-- FORM CLIENTE -->
+                <!-- ========================================= -->
+
+                <form
+                    id="formCliente"
+                    class="cadastro-container"
+                    enctype="multipart/form-data"
+                    novalidate
+                    hidden>
+
+                    <div class="cadastro">
+
+                        <label for="nomeCliente">
+
+                            Nome Completo ou Razão Social:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="nomeCliente"
+                            id="nomeCliente"
+                            autocomplete="name"
+                            placeholder="Digite seu nome"
+                            required>
+
+                    </div>
+
+                    <fieldset class="cadastro tipo-documento">
+
+                        <legend class="titulo-radio">
+
+                            Tipo de Cadastro:
+                            <span class="obrigatorio">*</span>
+
+                        </legend>
+
+                        <div class="radio-group">
+
+                            <label for="radioCpfCliente">
+
+                                <input
+                                    type="radio"
+                                    name="tipoDocumentoCliente"
+                                    id="radioCpfCliente"
+                                    value="cpf"
+                                    required>
+
+                                CPF
+
+                            </label>
+
+                            <label for="radioCnpjCliente">
+
+                                <input
+                                    type="radio"
+                                    name="tipoDocumentoCliente"
+                                    id="radioCnpjCliente"
+                                    value="cnpj"
+                                    checked
+                                    required>
+
+                                CNPJ
+
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <div class="cadastro">
+
+                        <label for="documentoCliente">
+
+                            CPF ou CNPJ:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="documentoCliente"
+                            id="documentoCliente"
+                            autocomplete="off"
+                            placeholder="00.000.000/0000-00"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label
+                            for="dataCliente"
+                            id="labelDataCliente">
+
+                            Data de Nascimento:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="date"
+                            name="dataCliente"
+                            id="dataCliente"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="emailCliente">
+
+                            E-mail:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="email"
+                            name="emailCliente"
+                            id="emailCliente"
+                            autocomplete="email"
+                            placeholder="exemplo@email.com"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="telefoneCliente">
+
+                            Telefone:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="tel"
+                            name="telefoneCliente"
+                            id="telefoneCliente"
+                            autocomplete="tel"
+                            placeholder="(99)99999-9999"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="cepCliente">
+
+                            CEP:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="cepCliente"
+                            id="cepCliente"
+                            autocomplete="postal-code"
+                            placeholder="00000-000"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="enderecoCliente">
+
+                            Endereço:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="enderecoCliente"
+                            id="enderecoCliente"
+                            autocomplete="street-address"
+                            placeholder="Digite seu endereço"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="numeroCliente">
+
+                            Número:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="numeroCliente"
+                            id="numeroCliente"
+                            placeholder="Número da residência"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="complementoCliente">
+
+                            Complemento:
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="complementoCliente"
+                            id="complementoCliente"
+                            placeholder="Apartamento, bloco, etc">
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="senhaCliente">
+
+                            Senha:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                name="senhaCliente"
+                                id="senhaCliente"
+                                minlength="6"
+                                placeholder="Digite sua senha"
+                                aria-describedby="mensagemCliente"
+                                required>
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="senhaCliente"
+                                aria-label="Mostrar senha"
+                                aria-pressed="false">
+
+                                Mostrar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="confirmarSenhaCliente">
+
+                            Confirmar senha:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                name="confirmarSenhaCliente"
+                                id="confirmarSenhaCliente"
+                                minlength="6"
+                                placeholder="Digite novamente"
+                                aria-describedby="mensagemCliente"
+                                required>
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="confirmarSenhaCliente"
+                                aria-label="Mostrar senha"
+                                aria-pressed="false">
+
+                                Mostrar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="cadastro-foto">
+
+                        <label
+                            for="fotoCliente"
+                            class="btn-upload">
+
+                            Foto de Perfil
+
+                        </label>
+
+                        <input
+                            type="file"
+                            name="fotoCliente"
+                            id="fotoCliente"
+                            accept="image/*"
+                            hidden>
+
+                    </div>
+
+                    <p
+                        class="mensagem"
+                        id="mensagemCliente"
+                        aria-live="polite">
+
+                    </p>
+
+                    <div class="cadastro-submit">
+
+                        <button
+                            class="botao"
+                            type="submit"
+                            data-action="cadastrar-cliente"
+                            data-loading="false">
+
+                            Cadastrar Cliente
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <!-- ========================================= -->
+                <!-- FORM PROFISSIONAL -->
+                <!-- ========================================= -->
+
+                <form
+                    id="formProfissional"
+                    class="cadastro-container"
+                    enctype="multipart/form-data"
+                    novalidate
+                    hidden>
+
+                    <div class="cadastro">
+
+                        <label for="razaoSocial">
+
+                            Nome Completo ou Razão Social:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="razaoSocial"
+                            id="razaoSocial"
+                            autocomplete="name"
+                            placeholder="Digite seu nome ou razão social"
+                            required>
+
+                    </div>
+
+                    <fieldset class="cadastro tipo-documento">
+
+                        <legend class="titulo-radio">
+
+                            Tipo de Cadastro:
+                            <span class="obrigatorio">*</span>
+
+                        </legend>
+
+                        <div class="radio-group">
+
+                            <label for="radioCpfProfissional">
+
+                                <input
+                                    type="radio"
+                                    name="tipoDocumentoProfissional"
+                                    id="radioCpfProfissional"
+                                    value="cpf"
+                                    required>
+
+                                CPF
+
+                            </label>
+
+                            <label for="radioCnpjProfissional">
+
+                                <input
+                                    type="radio"
+                                    name="tipoDocumentoProfissional"
+                                    id="radioCnpjProfissional"
+                                    value="cnpj"
+                                    checked
+                                    required>
+
+                                CNPJ
+
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <div class="cadastro">
+
+                        <label for="documentoProfissional">
+
+                            CPF ou CNPJ:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="documentoProfissional"
+                            id="documentoProfissional"
+                            autocomplete="off"
+                            placeholder="00.000.000/0000-00"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label
+                            for="dataProfissional"
+                            id="labelDataProfissional">
+
+                            Data de Nascimento:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="date"
+                            name="dataProfissional"
+                            id="dataProfissional"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="qualificacaoProfissional">
+
+                            Qualificação Profissional:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <select
+                            name="qualificacaoProfissional"
+                            id="qualificacaoProfissional"
+                            required>
+
+                            <option value="">
+                                Selecione sua profissão
+                            </option>
+
+                            <option value="eletricista">
+                                Eletricista
+                            </option>
+
+                            <option value="marceneiro">
+                                Marceneiro
+                            </option>
+
+                            <option value="pedreiro">
+                                Pedreiro
+                            </option>
+
+                            <option value="pintor">
+                                Pintor
+                            </option>
+
+                            <option value="encanador">
+                                Encanador
+                            </option>
+
+                            <option value="serralheiro">
+                                Serralheiro
+                            </option>
+
+                            <option value="vidraceiro">
+                                Vidraceiro
+                            </option>
+
+                            <option value="tecnico_refrigeracao">
+                                Técnico em Refrigeração
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="emailProfissional">
+
+                            E-mail:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="email"
+                            name="emailProfissional"
+                            id="emailProfissional"
+                            autocomplete="email"
+                            placeholder="exemplo@email.com"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="telefoneProfissional">
+
+                            Telefone:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="tel"
+                            name="telefoneProfissional"
+                            id="telefoneProfissional"
+                            autocomplete="tel"
+                            placeholder="(99)99999-9999"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="cepProfissional">
+
+                            CEP:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="cepProfissional"
+                            id="cepProfissional"
+                            autocomplete="postal-code"
+                            placeholder="00000-000"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="enderecoProfissional">
+
+                            Endereço:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="enderecoProfissional"
+                            id="enderecoProfissional"
+                            autocomplete="street-address"
+                            placeholder="Digite seu endereço"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="numeroProfissional">
+
+                            Número:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="numeroProfissional"
+                            id="numeroProfissional"
+                            placeholder="Número da residência"
+                            required>
+
+                    </div>
+
+                    <div class="cadastro">
+
+                        <label for="complementoProfissional">
+
+                            Complemento:
+
+                        </label>
+
+                        <input
+                            type="text"
+                            name="complementoProfissional"
+                            id="complementoProfissional"
+                            placeholder="Apartamento, bloco, etc">
+
+                    </div>
+
+                    <!-- ========================================= -->
+                    <!-- SENHA PROFISSIONAL -->
+                    <!-- ========================================= -->
+
+                    <div class="cadastro">
+
+                        <label for="senhaProfissional">
+
+                            Senha:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                name="senhaProfissional"
+                                id="senhaProfissional"
+                                minlength="8"
+                                placeholder="Digite sua senha"
+                                aria-describedby="mensagemProfissional"
+                                required>
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="senhaProfissional"
+                                aria-label="Mostrar senha"
+                                aria-pressed="false">
+
+                                Mostrar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ========================================= -->
+                    <!-- CONFIRMAR SENHA PROFISSIONAL -->
+                    <!-- ========================================= -->
+
+                    <div class="cadastro">
+
+                        <label for="confirmarSenhaProfissional">
+
+                            Confirmar senha:
+                            <span class="obrigatorio">*</span>
+
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                name="confirmarSenhaProfissional"
+                                id="confirmarSenhaProfissional"
+                                minlength="8"
+                                placeholder="Digite novamente"
+                                aria-describedby="mensagemProfissional"
+                                required>
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="confirmarSenhaProfissional"
+                                aria-label="Mostrar senha"
+                                aria-pressed="false">
+
+                                Mostrar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="cadastro-foto">
+
+                        <label
+                            for="fotoProfissional"
+                            class="btn-upload">
+
+                            Foto de Perfil
+
+                        </label>
+
+                        <input
+                            type="file"
+                            name="fotoProfissional"
+                            id="fotoProfissional"
+                            accept="image/*"
+                            hidden>
+
+                    </div>
+
+                    <div class="btn-anexar">
+
+                        <label
+                            for="documentosProfissional"
+                            class="btn-upload">
+
+                            Anexar documentos (PDF)
+
+                        </label>
+
+                        <input
+                            type="file"
+                            name="documentosProfissional"
+                            id="documentosProfissional"
+                            accept=".pdf"
+                            multiple
+                            hidden>
+
+                    </div>
+
+                    <p
+                        class="mensagem"
+                        id="mensagemProfissional"
+                        aria-live="polite">
+
+                    </p>
+
+                    <div class="cadastro-submit">
+
+                        <button
+                            class="botao"
+                            type="submit"
+                            data-action="cadastrar-profissional"
+                            data-loading="false">
+
+                            Cadastrar Profissional
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="box-footer">
+
+            <p>
+
+                &copy; 2026 Manut&OBRAS.
+                Todos os direitos reservados.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script
+        src="/html/js/cadastro.js"
+        defer>
+
+    </script>
+
+</body>
+
+</html>

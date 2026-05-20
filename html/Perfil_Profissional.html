@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Perfil profissional da plataforma Manut&OBRAS">
+
+    <title>
+
+        Perfil Profissional | Manut&OBRAS
+
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/html/css/style_perfil_profissional.css">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body
+    data-user-role="profissional"
+    data-user-status="ativo"
+    data-user-id="1"
+    data-profile-owner-id="1"
+    data-is-owner="true"
+    data-authenticated="true">
+
+    <!-- ========================================= -->
+    <!-- ACESSIBILIDADE -->
+    <!-- ========================================= -->
+
+    <div
+        id="toast-container"
+        aria-live="polite"
+        aria-atomic="true">
+    </div>
+
+    <div
+        id="live-region"
+        class="sr-only"
+        aria-live="polite"
+        aria-atomic="true">
+    </div>
+
+    <!-- ========================================= -->
+    <!-- HEADER -->
+    <!-- ========================================= -->
+
+    <header class="header">
+
+        <nav
+            class="nav"
+            aria-label="Menu principal">
+
+            <!-- MENU -->
+
+            <div class="menu-container">
+
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Abrir menu principal"
+                    aria-expanded="false"
+                    aria-controls="menu-dropdown"
+                    data-action="toggle-menu">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+                <!-- DROPDOWN -->
+
+                <div
+                    class="dropdown"
+                    id="menu-dropdown"
+                    aria-label="Menu de navegação do usuário"
+                    hidden>
+
+                    <ul class="dropdown-list">
+
+                        <li>
+
+                            <a href="/html/Especialistas.html">
+
+                                Página inicial
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="/html/Minha_conta.html">
+
+                                Minha conta
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="/html/Perfil_Profissional.html">
+
+                                Perfil profissional
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <button
+                                type="button"
+                                id="btn-logout"
+                                data-action="logout">
+
+                                Sair
+
+                            </button>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- LOGO -->
+
+            <a
+                href="/html/Especialistas.html"
+                class="logo-link"
+                aria-label="Ir para página inicial">
+
+                <img
+                    class="logoManut"
+                    src="/html/Img/Manut&OBRA.svg"
+                    alt="Logo Manut&OBRAS">
+
+            </a>
+
+            <!-- BUSCA -->
+
+            <form
+                class="search"
+                role="search"
+                aria-label="Buscar especialistas">
+
+                <label
+                    for="buscaEspecialista"
+                    class="sr-only">
+
+                    Buscar especialista
+
+                </label>
+
+                <input
+                    type="search"
+                    name="busca"
+                    id="buscaEspecialista"
+                    placeholder="Encontre um especialista"
+                    autocomplete="off">
+
+                <button
+                    type="submit"
+                    class="btn-search"
+                    aria-label="Pesquisar">
+
+                    <img
+                        src="/html/Img/Group 42.svg"
+                        alt=""
+                        aria-hidden="true">
+
+                </button>
+
+            </form>
+
+            <!-- ICONES -->
+
+            <div
+                class="header-icons"
+                aria-label="Atalhos do usuário">
+
+                <a
+                    href="/html/Especialistas.html"
+                    aria-label="Página inicial">
+
+                    <img
+                        src="/html/Img/clarity--home-line.svg"
+                        alt=""
+                        aria-hidden="true">
+
+                </a>
+
+                <img
+                    class="icon-avatar"
+                    id="avatar"
+                    src="/html/Img/Paulo_profissional.png"
+                    alt="Foto do usuário logado"
+                    width="44"
+                    height="44">
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ========================================= -->
+    <!-- MAIN -->
+    <!-- ========================================= -->
+
+    <main class="box-principal">
+
+        <h1 class="sr-only">
+
+            Perfil profissional
+
+        </h1>
+
+        <!-- ========================================= -->
+        <!-- BANNER -->
+        <!-- ========================================= -->
+
+        <section
+            class="banner"
+            aria-label="Banner do profissional">
+
+        </section>
+
+        <!-- ========================================= -->
+        <!-- PERFIL -->
+        <!-- ========================================= -->
+
+        <section
+            class="perfil-profissional"
+            aria-labelledby="titulo-perfil">
+
+            <article
+                class="card-perfil"
+                data-profile-id="1">
+
+                <!-- INTRO -->
+
+                <div class="intro-perfil">
+
+                    <img
+                        class="img-perfil"
+                        id="foto-profissional"
+                        src="/html/Img/Paulo_profissional.png"
+                        alt="Foto do profissional Paulo Silva"
+                        width="240"
+                        height="240">
+
+                    <div class="identificacao">
+
+                        <h2
+                            class="nome"
+                            id="titulo-perfil">
+
+                            Paulo Silva
+
+                        </h2>
+
+                        <p
+                            class="profissao"
+                            id="cargo-profissional">
+
+                            Eletricista Predial
+
+                        </p>
+
+                        <!-- SCORE -->
+
+                        <div
+                            class="score-profissional"
+                            id="score-profissional"
+                            data-score="4.9"
+                            data-total-reviews="137"
+                            aria-label="Nota média 4.9 com 137 avaliações">
+
+                            <span class="score-estrelas">
+
+                                ⭐ 4,9
+
+                            </span>
+
+                            <span class="score-avaliacoes">
+
+                                (137 avaliações)
+
+                            </span>
+
+                        </div>
+
+                        <!-- STATUS -->
+
+                        <div
+                            class="status-usuario"
+                            id="status-usuario">
+
+                            <span
+                                class="badge-status"
+                                data-status="ativo">
+
+                                Ativo
+
+                            </span>
+
+                            <button
+                                type="button"
+                                class="btn-editar-status"
+                                data-role-access="owner"
+                                data-action="editar-status">
+
+                                Editar status
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SOBRE -->
+
+                <section
+                    class="sobre-profissional"
+                    aria-labelledby="titulo-sobre">
+
+                    <div class="titulo-edicao">
+
+                        <h2
+                            class="sobre"
+                            id="titulo-sobre">
+
+                            Sobre
+
+                        </h2>
+
+                        <button
+                            type="button"
+                            class="btn-editar-resumo"
+                            data-role-access="owner"
+                            data-action="editar-resumo">
+
+                            Editar resumo
+
+                        </button>
+
+                    </div>
+
+                    <p
+                        class="resumo-card"
+                        id="descricao-profissional">
+
+                        Soluções em elétrica para residências e empresas comerciais.
+                        Serviços rápidos, seguros e especializados para manutenção,
+                        instalações e construções.
+
+                    </p>
+
+                    <p
+                        class="localizacao"
+                        id="cidade-profissional">
+
+                        Recife - PE, Brasil
+
+                    </p>
+
+                </section>
+
+                <!-- CONTATO -->
+
+                <div class="acoes-profissional">
+
+                    <a
+                        class="telefone"
+                        id="link-whatsapp"
+                        href="https://wa.me/5581999999999"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        WhatsApp
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- ========================================= -->
+        <!-- FEED -->
+        <!-- ========================================= -->
+
+        <section
+            class="feed-profissional"
+            data-component="feed"
+            aria-label="Publicações do profissional">
+
+            <!-- PUBLICAÇÃO -->
+
+            <article
+                class="box-publicacao"
+                data-role-access="owner">
+
+                <form
+                    id="form-publicacao"
+                    class="form-post"
+                    enctype="multipart/form-data"
+                    novalidate>
+
+                    <div class="img-textarea">
+
+                        <img
+                            class="imagem-publicacao"
+                            src="/html/Img/Paulo_profissional.png"
+                            alt="Foto do usuário"
+                            width="50"
+                            height="50">
+
+                        <div class="campo-publicacao">
+
+                            <label
+                                for="post"
+                                class="sr-only">
+
+                                Criar publicação
+
+                            </label>
+
+                            <textarea
+                                class="placeholder-publicacao"
+                                id="post"
+                                name="conteudoPost"
+                                rows="4"
+                                maxlength="500"
+                                placeholder="Compartilhe uma atualização profissional..."
+                                aria-label="Escreva uma nova publicação"
+                                required></textarea>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PREVIEW -->
+
+                    <div
+                        id="preview-midia"
+                        class="preview-midia"
+                        hidden>
+                    </div>
+
+                    <!-- AÇÕES -->
+
+                    <div class="icon-post">
+
+                        <div class="upload-midias">
+
+                            <!-- UPLOAD -->
+
+                            <label
+                                for="midia"
+                                class="btn-upload"
+                                aria-label="Adicionar imagem ou vídeo">
+
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="36"
+                                    height="36"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true">
+
+                                    <rect
+                                        x="3"
+                                        y="3"
+                                        width="18"
+                                        height="18"
+                                        rx="4"
+                                        ry="4">
+                                    </rect>
+
+                                    <path
+                                        d="M7 15L10.5 11.5L13.5 14.5L17 11">
+                                    </path>
+
+                                    <circle
+                                        cx="9"
+                                        cy="8"
+                                        r="1.5">
+                                    </circle>
+
+                                </svg>
+
+                            </label>
+
+                            <input
+                                type="file"
+                                id="midia"
+                                name="midiaPublicacao"
+                                accept="image/*,video/mp4,video/webm">
+
+                        </div>
+
+                        <!-- BOTÃO -->
+
+                        <button
+                            type="submit"
+                            id="btn-publicar"
+                            data-action="publicar-post"
+                            data-loading="false">
+
+                            Publicar
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </article>
+
+            <!-- ESTADOS -->
+
+            <div
+                id="feed-loading"
+                hidden>
+
+                Carregando publicações...
+
+            </div>
+
+            <div
+                id="feed-empty"
+                hidden>
+
+                Nenhuma publicação encontrada.
+
+            </div>
+
+            <!-- MURAL -->
+
+            <section
+                class="mural"
+                id="feed-posts"
+                data-container="posts"
+                aria-label="Posts do profissional"
+                aria-live="polite">
+
+            </section>
+
+        </section>
+
+        <!-- ========================================= -->
+        <!-- AVALIAÇÕES -->
+        <!-- ========================================= -->
+
+        <section
+            class="avaliacao"
+            data-component="avaliacoes">
+
+            <div class="topo-avaliacao">
+
+                <h2
+                    class="card-avaliacao"
+                    id="titulo-avaliacoes">
+
+                    Avaliações
+
+                </h2>
+
+                <button
+                    type="button"
+                    class="btn-avaliar-profissional"
+                    id="abrir-modal-avaliacao"
+                    data-role-access="cliente"
+                    data-action="abrir-modal-avaliacao"
+                    data-loading="false">
+
+                    Avaliar profissional
+
+                </button>
+
+            </div>
+
+            <!-- ESTADOS -->
+
+            <div
+                id="avaliacoes-loading"
+                hidden>
+
+                Carregando avaliações...
+
+            </div>
+
+            <div
+                id="avaliacoes-empty"
+                hidden>
+
+                Nenhuma avaliação encontrada.
+
+            </div>
+
+            <!-- LISTA -->
+
+            <section
+                id="lista-avaliacoes"
+                data-container="avaliacoes"
+                aria-labelledby="titulo-avaliacoes"
+                aria-live="polite">
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- ========================================= -->
+    <!-- TEMPLATE POSTS -->
+    <!-- ========================================= -->
+
+    <template id="post-template">
+
+        <article
+            class="post-card"
+            data-post-id="">
+
+            <header class="post-header">
+
+                <img
+                    class="post-avatar"
+                    src=""
+                    alt="">
+
+                <div class="post-info">
+
+                    <h3 class="post-autor"></h3>
+
+                    <p class="post-data"></p>
+
+                </div>
+
+            </header>
+
+            <div class="post-body">
+
+                <p class="post-texto"></p>
+
+                <div class="post-midia"></div>
+
+            </div>
+
+        </article>
+
+    </template>
+
+    <!-- ========================================= -->
+    <!-- TEMPLATE AVALIAÇÕES -->
+    <!-- ========================================= -->
+
+    <template id="avaliacao-template">
+
+        <article
+            class="avaliacao-card"
+            data-avaliacao-id="">
+
+            <header class="avaliacao-header">
+
+                <h3 class="avaliacao-autor"></h3>
+
+                <span class="avaliacao-nota"></span>
+
+            </header>
+
+            <p class="avaliacao-texto"></p>
+
+        </article>
+
+    </template>
+
+    <!-- ========================================= -->
+    <!-- FOOTER -->
+    <!-- ========================================= -->
+
+    <footer class="footer">
+
+        <div class="box-footer">
+
+            <p>
+
+                &copy; 2026 Manut&OBRAS.
+                Todos os direitos reservados.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ========================================= -->
+    <!-- JS -->
+    <!-- ========================================= -->
+
+    <script
+        src="/html/js/perfil_profissional.js"
+        defer>
+
+    </script>
+
+</body>
+
+</html>

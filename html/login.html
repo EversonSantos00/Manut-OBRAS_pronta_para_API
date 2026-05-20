@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- ========================================= -->
+    <!-- META TAGS -->
+    <!-- ========================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Acesse sua conta no Manut&OBRAS para contratar ou divulgar serviços profissionais.">
+
+    <meta
+        name="theme-color"
+        content="#034977">
+
+    <title>
+        Login | Manut&OBRAS
+    </title>
+
+    <!-- ========================================= -->
+    <!-- CSS -->
+    <!-- ========================================= -->
+
+    <link
+        rel="stylesheet"
+        href="/html/css/style_login.css">
+
+    <!-- ========================================= -->
+    <!-- FONTES -->
+    <!-- ========================================= -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body
+    data-page="login"
+    data-auth="guest">
+
+    <!-- ========================================= -->
+    <!-- MAIN -->
+    <!-- ========================================= -->
+
+    <main
+        class="main-login"
+        id="main-content">
+
+        <section
+            class="login"
+            aria-labelledby="titulo-login"
+            data-component="login-container">
+
+            <!-- ========================================= -->
+            <!-- FORM -->
+            <!-- ========================================= -->
+
+            <form
+                id="form-login"
+                class="form-login"
+                data-component="login-form"
+                novalidate>
+
+                <!-- HEADER -->
+
+                <header class="login-header">
+
+                    <h1 id="titulo-login">
+
+                        Login
+
+                    </h1>
+
+                    <p class="login-subtitle">
+
+                        Acesse sua conta no Manut&OBRAS
+
+                    </p>
+
+                </header>
+
+                <!-- ========================================= -->
+                <!-- INPUTS -->
+                <!-- ========================================= -->
+
+                <div class="box-inputs">
+
+                    <!-- EMAIL -->
+
+                    <div
+                        class="form-group"
+                        data-component="input-group">
+
+                        <label
+                            for="email"
+                            class="input-login">
+
+                            E-mail
+
+                        </label>
+
+                        <input
+                            type="email"
+                            name="email"
+                            id="email"
+                            class="form-input"
+                            placeholder="Digite seu e-mail"
+                            autocomplete="email"
+                            inputmode="email"
+                            required
+                            aria-describedby="mensagem-feedback"
+                            data-field="email">
+
+                    </div>
+
+                    <!-- SENHA -->
+
+                    <div
+                        class="form-group"
+                        data-component="input-group">
+
+                        <label
+                            for="senha"
+                            class="input-login">
+
+                            Senha
+
+                        </label>
+
+                        <div
+                            class="password-wrapper"
+                            data-component="password-field">
+
+                            <input
+                                type="password"
+                                name="senha"
+                                id="senha"
+                                class="form-input"
+                                placeholder="Digite sua senha"
+                                autocomplete="current-password"
+                                required
+                                minlength="6"
+                                aria-describedby="mensagem-feedback"
+                                data-field="password">
+
+                            <!-- TOGGLE PASSWORD -->
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                id="toggle-password"
+                                data-action="toggle-password"
+                                aria-label="Mostrar senha"
+                                aria-pressed="false">
+
+                                Mostrar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ========================================= -->
+                <!-- FEEDBACK -->
+                <!-- ========================================= -->
+
+                <p
+                    class="mensagem-feedback"
+                    id="mensagem-feedback"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true">
+
+                </p>
+
+                <!-- ========================================= -->
+                <!-- LOADING -->
+                <!-- ========================================= -->
+
+                <div
+                    class="loading-state"
+                    id="loading-state"
+                    hidden>
+
+                    Entrando...
+
+                </div>
+
+                <!-- ========================================= -->
+                <!-- BUTTON -->
+                <!-- ========================================= -->
+
+                <div class="box-button">
+
+                    <button
+                        type="submit"
+                        id="btn-login"
+                        class="btn-login"
+                        data-action="login"
+                        data-loading="false">
+
+                        <span class="btn-text">
+
+                            Entrar
+
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <!-- ========================================= -->
+                <!-- LINKS -->
+                <!-- ========================================= -->
+
+                <nav
+                    class="box-links"
+                    aria-label="Links de acesso">
+
+                    <p>
+
+                        Não tem conta?
+
+                        <a
+                            href="/html/Quem_e_Voce.html"
+                            data-action="cadastro">
+
+                            Cadastre-se
+
+                        </a>
+
+                    </p>
+
+                    <p>
+
+                        Esqueceu a senha?
+
+                        <a
+                            href="/html/recuperar_Senha.html"
+                            id="recuperar-senha"
+                            data-action="recuperar-senha">
+
+                            Recuperar senha
+
+                        </a>
+
+                    </p>
+
+                </nav>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- ========================================= -->
+    <!-- FOOTER -->
+    <!-- ========================================= -->
+
+    <footer class="footer">
+
+        <div class="box-footer">
+
+            <p>
+
+                &copy; 2026 Manut&OBRAS.
+                Todos os direitos reservados.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ========================================= -->
+    <!-- JS -->
+    <!-- ========================================= -->
+
+    <script
+        src="/html/js/login.js"
+        defer>
+
+    </script>
+
+</body>
+
+</html>

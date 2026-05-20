@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- ========================================= -->
+    <!-- META TAGS -->
+    <!-- ========================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Encontre especialistas para manutenção, reformas e obras no Manut&OBRAS.">
+
+    <title>Especialistas | Manut&OBRAS</title>
+
+    <!-- ========================================= -->
+    <!-- CSS -->
+    <!-- ========================================= -->
+
+    <link
+        rel="stylesheet"
+        href="/html/css/style_especialistas.css">
+
+    <!-- ========================================= -->
+    <!-- FONT -->
+    <!-- ========================================= -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- HEADER -->
+    <!-- ========================================= -->
+
+    <header class="header">
+
+        <!-- ========================================= -->
+        <!-- NAV -->
+        <!-- ========================================= -->
+
+        <nav
+            class="nav"
+            aria-label="Menu principal">
+
+            <!-- MENU -->
+
+            <div
+                class="menu-container"
+                data-component="menu">
+
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    data-action="menu-toggle"
+                    aria-label="Abrir menu principal"
+                    aria-expanded="false"
+                    aria-controls="menu-dropdown">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+                <!-- DROPDOWN -->
+
+                <div
+                    class="dropdown"
+                    id="menu-dropdown"
+                    role="menu"
+                    hidden>
+
+                    <ul class="dropdown-list">
+
+                        <li>
+
+                            <a
+                                href="/html/Especialistas.html"
+                                role="menuitem">
+
+                                Página inicial
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                href="/html/Minha_conta.html"
+                                role="menuitem">
+
+                                Minha conta
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                href="/html/Perfil_Profissional.html"
+                                role="menuitem">
+
+                                Perfil profissional
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <button
+                                type="button"
+                                id="btn-logout"
+                                class="btn-logout"
+                                data-action="logout">
+
+                                Sair
+
+                            </button>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- LOGO -->
+
+            <a
+                href="/html/Especialistas.html"
+                class="logo-link"
+                aria-label="Página inicial Manut&OBRAS">
+
+                <img
+                    class="logoManut"
+                    src="/html/Img/Manut&OBRA.svg"
+                    alt="Logo Manut&OBRAS">
+
+            </a>
+
+            <!-- BUSCA -->
+
+            <form
+                class="search"
+                id="form-busca"
+                role="search"
+                aria-label="Buscar especialistas"
+                data-component="search">
+
+                <label
+                    for="buscaEspecialista"
+                    class="sr-only">
+
+                    Buscar especialista
+
+                </label>
+
+                <input
+                    type="search"
+                    name="busca"
+                    id="buscaEspecialista"
+                    class="search-input"
+                    placeholder="Encontre um especialista"
+                    autocomplete="off"
+                    data-search="especialistas">
+
+                <button
+                    type="submit"
+                    class="btn-search"
+                    data-action="buscar-especialista"
+                    aria-label="Pesquisar especialista">
+
+                    <img
+                        src="/html/Img/Group 42.svg"
+                        alt="">
+
+                </button>
+
+            </form>
+
+            <!-- AÇÕES HEADER -->
+
+            <div
+                class="header-icons"
+                aria-label="Atalhos do usuário">
+
+                <!-- HOME -->
+
+                <a
+                    href="/html/Especialistas.html"
+                    class="icon-button"
+                    aria-label="Página inicial">
+
+                    <img
+                        src="/html/Img/clarity--home-line.svg"
+                        alt="">
+
+                </a>
+
+                <!-- AVATAR -->
+
+                <div class="avatar-wrapper">
+
+                    <img
+                        class="icon-avatar"
+                        id="avatar"
+                        src="/html/Img/Paulo_profissional.png"
+                        alt="Foto do usuário logado"
+                        width="44"
+                        height="44">
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!-- ========================================= -->
+        <!-- HERO -->
+        <!-- ========================================= -->
+
+        <section
+            class="hero"
+            aria-labelledby="titulo-especialistas">
+
+            <div class="hero-content">
+
+                <h1
+                    class="hero-title"
+                    id="titulo-especialistas">
+
+                    Encontre os Melhores Especialistas em
+                    <span id="cidade-atual">
+
+                        Recife
+
+                    </span>
+
+                </h1>
+
+            </div>
+
+        </section>
+
+    </header>
+
+    <!-- ========================================= -->
+    <!-- MAIN -->
+    <!-- ========================================= -->
+
+    <main
+        class="main"
+        id="main-content">
+
+        <!-- ========================================= -->
+        <!-- FILTROS -->
+        <!-- ========================================= -->
+
+        <section
+            class="filters-section"
+            aria-labelledby="titulo-filtros"
+            data-component="filters">
+
+            <h2
+                class="sr-only"
+                id="titulo-filtros">
+
+                Filtros de especialistas
+
+            </h2>
+
+            <!-- FORMULÁRIO -->
+
+            <form
+                class="filters-form"
+                id="filters-form">
+
+                <div class="filters-group">
+
+                    <!-- FILTRO -->
+
+                    <button
+                        type="button"
+                        class="filter-button"
+                        data-action="abrir-filtros"
+                        aria-controls="filters-modal"
+                        aria-expanded="false"
+                        aria-pressed="false">
+
+                        <span>
+
+                            Filtros
+
+                        </span>
+
+                        <svg
+                            class="icon-filter"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                            fill="none">
+
+                            <path
+                                d="M4 6H20"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round" />
+
+                            <circle
+                                cx="9"
+                                cy="6"
+                                r="2"
+                                fill="currentColor" />
+
+                            <path
+                                d="M4 12H20"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round" />
+
+                            <circle
+                                cx="15"
+                                cy="12"
+                                r="2"
+                                fill="currentColor" />
+
+                            <path
+                                d="M4 18H20"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round" />
+
+                            <circle
+                                cx="11"
+                                cy="18"
+                                r="2"
+                                fill="currentColor" />
+
+                        </svg>
+
+                    </button>
+
+                    <!-- LOCALIZAÇÃO -->
+
+                    <button
+                        type="button"
+                        class="filter-button"
+                        data-action="abrir-localizacao"
+                        aria-pressed="false">
+
+                        <span>
+
+                            Localização
+
+                        </span>
+
+                        <svg
+                            class="icon-filter"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                            fill="none">
+
+                            <path
+                                d="M12 21s-6-5.33-6-11a6 6 0 1 1 12 0c0 5.67-6 11-6 11Z"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round" />
+
+                            <circle
+                                cx="12"
+                                cy="10"
+                                r="2.5"
+                                fill="currentColor" />
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+                <!-- ========================================= -->
+                <!-- MODAL FILTROS -->
+                <!-- ========================================= -->
+
+                <aside
+                    class="filters-modal"
+                    id="filters-modal"
+                    aria-hidden="true"
+                    hidden>
+
+                    <!-- OVERLAY -->
+
+                    <button
+                        type="button"
+                        class="filters-overlay"
+                        data-action="fechar-filtros"
+                        aria-label="Fechar filtros">
+
+                    </button>
+
+                    <!-- PAINEL -->
+
+                    <div
+                        class="filters-panel"
+                        role="dialog"
+                        aria-modal="true"
+                        aria-labelledby="titulo-modal-filtros">
+
+                        <!-- HEADER -->
+
+                        <div class="filters-panel-header">
+
+                            <h2 id="titulo-modal-filtros">
+
+                                Filtros
+
+                            </h2>
+
+                            <button
+                                type="button"
+                                class="close-filters"
+                                data-action="fechar-filtros"
+                                aria-label="Fechar filtros">
+
+                                ✕
+
+                            </button>
+
+                        </div>
+
+                        <!-- CONTEÚDO -->
+
+                        <div class="filters-panel-content">
+
+                            <!-- ESPECIALIDADE -->
+
+                            <fieldset class="filter-fieldset">
+
+                                <legend>
+
+                                    Especialidade
+
+                                </legend>
+
+                                <label>
+
+                                    <input
+                                        type="checkbox"
+                                        name="especialidade"
+                                        value="eletricista">
+
+                                    Eletricista
+
+                                </label>
+
+                                <label>
+
+                                    <input
+                                        type="checkbox"
+                                        name="especialidade"
+                                        value="encanador">
+
+                                    Encanador
+
+                                </label>
+
+                                <label>
+
+                                    <input
+                                        type="checkbox"
+                                        name="especialidade"
+                                        value="pedreiro">
+
+                                    Pedreiro
+
+                                </label>
+
+                            </fieldset>
+
+                            <!-- AVALIAÇÃO -->
+
+                            <fieldset class="filter-fieldset">
+
+                                <legend>
+
+                                    Avaliação
+
+                                </legend>
+
+                                <label>
+
+                                    <input
+                                        type="radio"
+                                        name="avaliacao"
+                                        value="5">
+
+                                    5 estrelas
+
+                                </label>
+
+                                <label>
+
+                                    <input
+                                        type="radio"
+                                        name="avaliacao"
+                                        value="4">
+
+                                    4 estrelas ou mais
+
+                                </label>
+
+                            </fieldset>
+
+                        </div>
+
+                        <!-- FOOTER -->
+
+                        <div class="filters-panel-footer">
+
+                            <button
+                                type="button"
+                                class="btn-secondary">
+
+                                Limpar
+
+                            </button>
+
+                            <button
+                                type="submit"
+                                class="btn-primary"
+                                data-action="aplicar-filtros">
+
+                                Aplicar filtros
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </form>
+
+        </section>
+
+        <!-- ========================================= -->
+        <!-- RESULTADOS -->
+        <!-- ========================================= -->
+
+        <section
+            class="results-section"
+            aria-labelledby="titulo-resultados">
+
+            <!-- HEADER RESULTADOS -->
+
+            <div class="results-header">
+
+                <h2
+                    class="results-title"
+                    id="titulo-resultados">
+
+                    Especialistas disponíveis
+
+                </h2>
+
+                <p
+                    class="results-count"
+                    id="results-count">
+
+                    2 especialistas encontrados
+
+                </p>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- ESTADOS -->
+            <!-- ========================================= -->
+
+            <!-- LOADING -->
+
+            <div
+                class="state-loading"
+                id="loading-state"
+                hidden>
+
+                Carregando especialistas...
+
+            </div>
+
+            <!-- EMPTY -->
+
+            <div
+                class="state-empty"
+                id="empty-state"
+                hidden>
+
+                Nenhum especialista encontrado.
+
+            </div>
+
+            <!-- ERROR -->
+
+            <div
+                class="state-error"
+                id="error-state"
+                hidden>
+
+                Ocorreu um erro ao carregar os especialistas.
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- GRID -->
+            <!-- ========================================= -->
+
+            <div
+                class="cards-container"
+                id="especialistas-container"
+                data-container="especialistas"
+                data-component="cards">
+
+                <!-- CARD 1 -->
+
+                <article
+                    class="card"
+                    data-component="card"
+                    data-especialista-id="1"
+                    data-category="eletricista"
+                    data-location="recife"
+                    data-page="1">
+
+                    <a
+                        href="/html/Perfil_Profissional.html"
+                        class="card-link"
+                        aria-label="Ver perfil de Paulo Mendonça">
+
+                        <div class="card-img">
+
+                            <img
+                                src="/html/Img/Paulo_profissional.png"
+                                alt="Foto do especialista Paulo Mendonça"
+                                loading="lazy">
+
+                        </div>
+
+                        <div class="card-content">
+
+                            <header class="card-header">
+
+                                <h3 class="card-title">
+
+                                    Paulo Mendonça
+
+                                </h3>
+
+                                <p class="card-profession">
+
+                                    Eletricista Predial
+
+                                </p>
+
+                            </header>
+
+                            <div
+                                class="card-rating"
+                                aria-label="Avaliação do especialista">
+
+                                <span class="stars">
+
+                                    ⭐⭐⭐⭐☆
+
+                                </span>
+
+                            </div>
+
+                            <div class="card-location">
+
+                                <span>
+
+                                    Recife, PE
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+
+                </article>
+
+                <!-- CARD 2 -->
+
+                <article
+                    class="card"
+                    data-component="card"
+                    data-especialista-id="2"
+                    data-category="encanador"
+                    data-location="recife"
+                    data-page="1">
+
+                    <a
+                        href="/html/Perfil_Profissional.html"
+                        class="card-link"
+                        aria-label="Ver perfil de Anderson Souza">
+
+                        <div class="card-img">
+
+                            <img
+                                src="/html/Img/Anderson_Souza.png"
+                                alt="Foto do especialista Anderson Souza"
+                                loading="lazy">
+
+                        </div>
+
+                        <div class="card-content">
+
+                            <header class="card-header">
+
+                                <h3 class="card-title">
+
+                                    Anderson Souza
+
+                                </h3>
+
+                                <p class="card-profession">
+
+                                    Encanador
+
+                                </p>
+
+                            </header>
+
+                            <div
+                                class="card-rating"
+                                aria-label="Avaliação do especialista">
+
+                                <span class="stars">
+
+                                    ⭐⭐⭐☆☆
+
+                                </span>
+
+                            </div>
+
+                            <div class="card-location">
+
+                                <span>
+
+                                    Recife, PE
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ========================================= -->
+    <!-- TEMPLATE CARD -->
+    <!-- ========================================= -->
+
+    <template id="especialista-template">
+
+        <article
+            class="card"
+            data-component="card"
+            data-especialista-id=""
+            data-category=""
+            data-location=""
+            data-page="">
+
+            <a
+                href="#"
+                class="card-link">
+
+                <div class="card-img">
+
+                    <img
+                        src=""
+                        alt=""
+                        loading="lazy">
+
+                </div>
+
+                <div class="card-content">
+
+                    <header class="card-header">
+
+                        <h3 class="card-title"></h3>
+
+                        <p class="card-profession"></p>
+
+                    </header>
+
+                    <div
+                        class="card-rating"
+                        aria-label="Avaliação do especialista">
+
+                        <span class="stars"></span>
+
+                    </div>
+
+                    <div class="card-location">
+
+                        <span></span>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+        </article>
+
+    </template>
+
+    <!-- ========================================= -->
+    <!-- FOOTER -->
+    <!-- ========================================= -->
+
+    <footer class="footer">
+
+        <div class="box-footer">
+
+            <p>
+
+                &copy; 2026 Manut&OBRAS. Todos os direitos reservados.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script
+        src="/html/js/especialistas.js"
+        defer>
+    </script>
+
+</body>
+
+</html>

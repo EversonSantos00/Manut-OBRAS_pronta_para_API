@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Conta | Manut&OBRAS</title>
+
+    <link
+        rel="stylesheet"
+        href="/html/css/style_minha_conta.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- HEADER -->
+    <!-- ========================================= -->
+
+    <header class="header">
+
+        <nav
+            class="nav"
+            aria-label="Menu principal">
+
+            <!-- ========================================= -->
+            <!-- MENU HAMBURGER + DROPDOWN -->
+            <!-- ========================================= -->
+
+            <div class="menu-container">
+
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    data-action="toggle-menu"
+                    aria-label="Abrir menu principal"
+                    aria-expanded="false"
+                    aria-controls="menu-dropdown">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+                <div
+                    class="dropdown"
+                    id="menu-dropdown"
+                    aria-label="Menu de navegação do usuário"
+                    hidden>
+
+                    <ul class="dropdown-list">
+
+                        <li>
+
+                            <a href="/html/Especialistas.html">
+
+                                Página inicial
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="/html/Minha_conta.html">
+
+                                Minha conta
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="/html/Perfil_Profissional.html">
+
+                                Perfil profissional
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <button
+                                type="button"
+                                id="btn-logout"
+                                data-action="logout">
+
+                                Sair
+
+                            </button>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- LOGO -->
+            <!-- ========================================= -->
+
+            <div class="logo-link">
+
+                <img
+                    class="logoManut"
+                    src="/html/Img/Manut&OBRA.svg"
+                    alt="Logo Manut&OBRAS">
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- BUSCA -->
+            <!-- ========================================= -->
+
+            <form
+                class="search"
+                role="search"
+                aria-label="Buscar especialistas">
+
+                <label
+                    for="buscaEspecialista"
+                    class="sr-only">
+
+                    Buscar especialista
+
+                </label>
+
+                <input
+                    type="search"
+                    name="busca"
+                    id="buscaEspecialista"
+                    placeholder="Encontre um especialista"
+                    autocomplete="off"
+                    required>
+
+                <button
+                    type="submit"
+                    class="btn-search"
+                    aria-label="Pesquisar">
+
+                    <img
+                        src="/html/Img/Group 42.svg"
+                        alt="">
+
+                </button>
+
+            </form>
+
+            <!-- ========================================= -->
+            <!-- AÇÕES DO HEADER -->
+            <!-- ========================================= -->
+
+            <div
+                class="header-icons"
+                aria-label="Atalhos do usuário">
+
+                <a
+                    href="/html/Especialistas.html"
+                    aria-label="Página inicial">
+
+                    <img
+                        src="/html/Img/clarity--home-line.svg"
+                        alt="">
+
+                </a>
+
+                <!-- ========================================= -->
+                <!-- AVATAR -->
+                <!-- ========================================= -->
+
+                <img
+                    class="icon-avatar"
+                    id="avatar"
+                    src="/html/Img/Paulo_profissional.png"
+                    alt="Foto do usuário logado"
+                    width="44"
+                    height="44">
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ========================================= -->
+    <!-- MAIN -->
+    <!-- ========================================= -->
+
+    <main
+        class="main"
+        id="conteudo-principal">
+
+        <section
+            class="minha-conta"
+            aria-labelledby="titulo-pagina">
+
+            <h1
+                class="titulo"
+                id="titulo-pagina">
+
+                Minha Conta
+
+            </h1>
+
+            <article class="card">
+
+                <!-- ========================================= -->
+                <!-- PERFIL -->
+                <!-- ========================================= -->
+
+                <section
+                    class="perfil"
+                    aria-labelledby="nome-usuario">
+
+                    <img
+                        src="/html/Img/Paulo_profissional.png"
+                        alt="Foto do usuário"
+                        id="fotoPerfil">
+
+                    <input
+                        type="file"
+                        id="fotoUsuario"
+                        name="fotoUsuario"
+                        accept="image/*"
+                        aria-label="Selecionar nova foto de perfil"
+                        hidden>
+
+                    <label
+                        for="fotoUsuario"
+                        class="btn-foto">
+
+                        Alterar foto
+
+                    </label>
+
+                    <h2
+                        class="nome-usuario"
+                        id="nome-usuario">
+
+                    </h2>
+
+                    <p
+                        class="tipo-usuario"
+                        id="tipo-usuario">
+
+                    </p>
+
+                </section>
+
+                <!-- ========================================= -->
+                <!-- DADOS -->
+                <!-- ========================================= -->
+
+                <section
+                    class="dados"
+                    aria-labelledby="titulo-dados">
+
+                    <h2 id="titulo-dados">
+
+                        Dados da Conta
+
+                    </h2>
+
+                    <div class="acoes-edicao">
+
+                        <button
+                            type="button"
+                            id="btn-editar"
+                            class="btn-secundario"
+                            data-action="editar-dados"
+                            aria-label="Habilitar edição dos dados">
+
+                            Alterar dados
+
+                        </button>
+
+                    </div>
+
+                    <!-- ========================================= -->
+                    <!-- FORM CLIENTE -->
+                    <!-- ========================================= -->
+
+                    <form
+                        id="formCliente"
+                        class="form"
+                        enctype="multipart/form-data"
+                        novalidate
+                        hidden>
+
+                        <input
+                            type="hidden"
+                            name="idCliente"
+                            id="idCliente">
+
+                        <input
+                            type="hidden"
+                            name="tipoUsuario"
+                            value="cliente">
+
+                        <div class="form-group full">
+
+                            <label for="nomeCliente">
+
+                                Nome Completo ou Razão Social
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="nomeCliente"
+                                id="nomeCliente"
+                                autocomplete="name"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group full tipo-documento">
+
+                            <span class="titulo-radio">
+
+                                Tipo de Cadastro
+
+                            </span>
+
+                            <div class="radio-group">
+
+                                <label for="radioCpfCliente">
+
+                                    <input
+                                        type="radio"
+                                        name="tipoDocumentoCliente"
+                                        id="radioCpfCliente"
+                                        value="cpf"
+                                        disabled>
+
+                                    CPF
+
+                                </label>
+
+                                <label for="radioCnpjCliente">
+
+                                    <input
+                                        type="radio"
+                                        name="tipoDocumentoCliente"
+                                        id="radioCnpjCliente"
+                                        value="cnpj"
+                                        disabled>
+
+                                    CNPJ
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-group full">
+
+                            <input
+                                type="text"
+                                name="documentoCliente"
+                                id="documentoCliente"
+                                autocomplete="off"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label
+                                for="dataCliente"
+                                id="labelDataCliente">
+
+                                Data de Nascimento
+
+                            </label>
+
+                            <input
+                                type="date"
+                                name="dataCliente"
+                                id="dataCliente"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="emailCliente">
+
+                                E-mail
+
+                            </label>
+
+                            <input
+                                type="email"
+                                name="emailCliente"
+                                id="emailCliente"
+                                autocomplete="email"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="telefoneCliente">
+
+                                Telefone
+
+                            </label>
+
+                            <input
+                                type="tel"
+                                name="telefoneCliente"
+                                id="telefoneCliente"
+                                autocomplete="tel"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="cepCliente">
+
+                                CEP
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="cepCliente"
+                                id="cepCliente"
+                                autocomplete="postal-code"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group full">
+
+                            <label for="enderecoCliente">
+
+                                Endereço
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="enderecoCliente"
+                                id="enderecoCliente"
+                                autocomplete="street-address"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="numeroCliente">
+
+                                Número
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="numeroCliente"
+                                id="numeroCliente"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="complementoCliente">
+
+                                Complemento
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="complementoCliente"
+                                id="complementoCliente"
+                                disabled>
+
+                        </div>
+
+                        <p
+                            id="mensagemCliente"
+                            class="mensagem"
+                            role="status"
+                            aria-live="polite">
+                        </p>
+
+                        <div class="acoes full">
+
+                            <button
+                                type="submit"
+                                class="btn-principal"
+                                data-action="salvar-cliente">
+
+                                Salvar Alterações
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <!-- ========================================= -->
+                    <!-- FORM PROFISSIONAL -->
+                    <!-- ========================================= -->
+
+                    <form
+                        id="formProfissional"
+                        class="form"
+                        enctype="multipart/form-data"
+                        novalidate
+                        hidden>
+
+                        <input
+                            type="hidden"
+                            name="idProfissional"
+                            id="idProfissional">
+
+                        <input
+                            type="hidden"
+                            name="tipoUsuario"
+                            value="profissional">
+
+                        <div class="form-group full">
+
+                            <label for="razaoSocial">
+
+                                Nome Completo ou Razão Social
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="razaoSocial"
+                                id="razaoSocial"
+                                autocomplete="name"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group full tipo-documento">
+
+                            <span class="titulo-radio">
+
+                                Tipo de Cadastro
+
+                            </span>
+
+                            <div class="radio-group">
+
+                                <label for="radioCpfProfissional">
+
+                                    <input
+                                        type="radio"
+                                        name="tipoDocumentoProfissional"
+                                        id="radioCpfProfissional"
+                                        value="cpf"
+                                        disabled>
+
+                                    CPF
+
+                                </label>
+
+                                <label for="radioCnpjProfissional">
+
+                                    <input
+                                        type="radio"
+                                        name="tipoDocumentoProfissional"
+                                        id="radioCnpjProfissional"
+                                        value="cnpj"
+                                        disabled>
+
+                                    CNPJ
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-group full">
+
+                            <input
+                                type="text"
+                                name="documentoProfissional"
+                                id="documentoProfissional"
+                                autocomplete="off"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label
+                                for="dataProfissional"
+                                id="labelDataProfissional">
+
+                                Data de Nascimento
+
+                            </label>
+
+                            <input
+                                type="date"
+                                name="dataProfissional"
+                                id="dataProfissional"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group full">
+
+                            <label for="qualificacaoProfissional">
+
+                                Qualificação Profissional
+
+                            </label>
+
+                            <select
+                                name="qualificacaoProfissional"
+                                id="qualificacaoProfissional"
+                                required
+                                disabled>
+
+                                <option value="">
+                                    Selecione sua profissão
+                                </option>
+
+                                <option value="eletricista">
+                                    Eletricista
+                                </option>
+
+                                <option value="marceneiro">
+                                    Marceneiro
+                                </option>
+
+                                <option value="pedreiro">
+                                    Pedreiro
+                                </option>
+
+                                <option value="pintor">
+                                    Pintor
+                                </option>
+
+                                <option value="encanador">
+                                    Encanador
+                                </option>
+
+                                <option value="serralheiro">
+                                    Serralheiro
+                                </option>
+
+                                <option value="vidraceiro">
+                                    Vidraceiro
+                                </option>
+
+                                <option value="tecnico_refrigeracao">
+                                    Técnico em Refrigeração
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="emailProfissional">
+
+                                E-mail
+
+                            </label>
+
+                            <input
+                                type="email"
+                                name="emailProfissional"
+                                id="emailProfissional"
+                                autocomplete="email"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="telefoneProfissional">
+
+                                Telefone
+
+                            </label>
+
+                            <input
+                                type="tel"
+                                name="telefoneProfissional"
+                                id="telefoneProfissional"
+                                autocomplete="tel"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="cepProfissional">
+
+                                CEP
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="cepProfissional"
+                                id="cepProfissional"
+                                autocomplete="postal-code"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group full">
+
+                            <label for="enderecoProfissional">
+
+                                Endereço
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="enderecoProfissional"
+                                id="enderecoProfissional"
+                                autocomplete="street-address"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="numeroProfissional">
+
+                                Número
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="numeroProfissional"
+                                id="numeroProfissional"
+                                required
+                                disabled>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="complementoProfissional">
+
+                                Complemento
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="complementoProfissional"
+                                id="complementoProfissional"
+                                disabled>
+
+                        </div>
+
+                        <div
+                            class="acoes full"
+                            id="grupoDocumentos">
+
+                            <label
+                                for="documentosProfissional"
+                                class="btn-secundario">
+
+                                Anexar documentos (PDF)
+
+                            </label>
+
+                            <input
+                                type="file"
+                                name="documentosProfissional"
+                                id="documentosProfissional"
+                                accept=".pdf"
+                                multiple
+                                hidden>
+
+                        </div>
+
+                        <p
+                            id="mensagemProfissional"
+                            class="mensagem"
+                            role="status"
+                            aria-live="polite">
+                        </p>
+
+                        <div class="acoes full">
+
+                            <button
+                                type="submit"
+                                class="btn-principal"
+                                data-action="salvar-profissional">
+
+                                Salvar Alterações
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- ========================================= -->
+    <!-- FOOTER -->
+    <!-- ========================================= -->
+
+    <footer class="footer">
+
+        <div class="box-footer">
+
+            <p>
+
+                &copy; 2026 Manut&OBRAS.
+                Todos os direitos reservados.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script
+        src="/html/js/minha_conta.js"
+        defer>
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,1043 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   VARIÁVEIS
+========================================================= */
+
+:root {
+
+/* =========================================================
+   CORES
+========================================================= */
+
+--color-primary: #034977;
+--color-primary-hover: #023656;
+
+--color-secondary: #F47A20;
+--color-secondary-hover: #d96511;
+
+--color-success: #16a34a;
+
+--color-error: #dc2626;
+
+--color-background: #e6edf3;
+
+--color-surface: #FFFFFF;
+
+--color-surface-alt: #f3f4f6;
+
+--color-border: #dbe4ee;
+
+--color-text: #1f2937;
+
+--color-text-muted: #4b5563;
+
+--color-text-light: #FFFFFF;
+
+--color-focus:
+    rgba(3, 73, 119, 0.15);
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+--input-border:
+    2px solid var(--color-border);
+
+--input-border-focus:
+    2px solid var(--color-primary);
+
+--input-shadow-focus:
+    0 0 0 4px rgba(3, 73, 119, 0.15);
+
+/* =========================================================
+   TIPOGRAFIA
+========================================================= */
+
+--font-primary:
+    'Inter',
+    sans-serif;
+
+/* =========================================================
+   RADII
+========================================================= */
+
+--radius-sm: 8px;
+
+--radius-md: 12px;
+
+--radius-lg: 18px;
+
+--radius-xl: 24px;
+
+--radius-default: 12px;
+
+--radius-full: 999px;
+
+/* =========================================================
+   SHADOWS
+========================================================= */
+
+--shadow-sm:
+    0 2px 10px rgba(0, 0, 0, 0.05);
+
+--shadow-md:
+    0 10px 25px rgba(0, 0, 0, 0.08);
+
+--shadow-dropdown:
+    0 10px 25px rgba(0, 0, 0, 0.12);
+
+--shadow-default:
+    0 10px 30px rgba(0, 0, 0, 0.06);
+
+--shadow-header:
+    0 2px 10px rgba(0, 0, 0, 0.05);
+
+/* =========================================================
+   TRANSIÇÕES
+========================================================= */
+
+--transition:
+    0.18s ease-in-out;
+
+--transition-default:
+    0.2s ease;
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+--header-height: 80px;
+}
+
+/* =========================================================
+   HTML / BODY
+========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color:
+        var(--color-background);
+
+    font-family:
+        var(--font-primary);
+
+    color:
+        var(--color-text);
+
+    line-height: 1.5;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+/* =========================================================
+   ACESSIBILIDADE
+========================================================= */
+
+.sr-only {
+
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+
+    clip: rect(0, 0, 0, 0);
+
+    white-space: nowrap;
+
+    border: 0;
+}
+
+:focus-visible {
+
+    outline: none;
+
+    box-shadow:
+        0 0 0 4px var(--color-focus);
+}
+
+.header {
+    width: 100%;
+}
+
+/* =========================================================
+   NAV
+========================================================= */
+
+.nav {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+
+    width: 100%;
+
+    min-height: 80px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 12px 20px;
+
+    flex-wrap: wrap;
+
+    background-color:
+        var(--color-surface);
+
+    box-shadow:
+        var(--shadow-sm);
+}
+
+/* =========================================================
+   MENU CONTAINER
+========================================================= */
+
+.menu-container {
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+}
+
+/* =========================================================
+   MENU HAMBURGER
+========================================================= */
+
+.menu-toggle {
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 6px;
+
+    border: none;
+
+    border-radius:
+        var(--radius-md);
+
+    background: transparent;
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--transition);
+}
+
+.menu-toggle:hover {
+
+    background-color:
+        rgba(3, 73, 119, 0.08);
+}
+
+.menu-toggle span {
+
+    width: 30px;
+    height: 4px;
+
+    border-radius:
+        var(--radius-full);
+
+    background-color:
+        var(--color-primary);
+
+    transition:
+        var(--transition);
+}
+
+/* =========================================================
+   DROPDOWN
+========================================================= */
+
+.dropdown {
+
+    position: absolute;
+
+    top: 60px;
+    left: 0;
+
+    width: 240px;
+
+    background:
+        var(--color-surface);
+
+    border:
+        1px solid var(--color-border);
+
+    border-radius:
+        var(--radius-lg);
+
+    box-shadow:
+        var(--shadow-dropdown);
+
+    overflow: hidden;
+
+    z-index: 2000;
+}
+
+.dropdown[hidden] {
+    display: none;
+}
+
+.dropdown-list {
+    list-style: none;
+}
+
+.dropdown-list li {
+    width: 100%;
+}
+
+.dropdown-list a,
+.dropdown-list button {
+
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    padding:
+        1rem 1.2rem;
+
+    border: none;
+
+    background: transparent;
+
+    text-decoration: none;
+
+    color:
+        var(--color-text);
+
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--transition),
+        color var(--transition);
+}
+
+.dropdown-list a:hover,
+.dropdown-list button:hover {
+
+    background:
+        rgba(3, 73, 119, 0.08);
+
+    color:
+        var(--color-primary);
+}
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logo-link {
+
+    display: flex;
+    align-items: center;
+
+    pointer-events: none;
+
+    cursor: default;
+}
+
+.logoManut {
+
+    width: clamp(140px, 18vw, 240px);
+
+    max-width: 100%;
+
+    display: block;
+}
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.search {
+
+    position: relative;
+
+    flex: 1 1 320px;
+
+    width: 100%;
+
+    max-width: 520px;
+
+    margin: 0 auto;
+}
+
+.search input {
+
+    width: 100%;
+    min-height: 48px;
+
+    padding:
+        0.875rem 3rem 0.875rem 1rem;
+
+    border:
+        var(--input-border);
+
+    border-radius:
+        var(--radius-full);
+
+    background:
+        rgba(242, 238, 238, 0.8);
+
+    color:
+        var(--color-text);
+
+    font-family:
+        var(--font-primary);
+
+    font-size: 0.95rem;
+
+    transition:
+        border-color var(--transition),
+        background-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.search input::placeholder {
+
+    color: #6b7280;
+
+    opacity: 1;
+
+    font-family:
+        'Inter',
+        sans-serif;
+
+    font-size: 0.95rem;
+
+    font-weight: 500;
+}
+
+.search input:focus-visible {
+
+    border:
+        var(--input-border-focus);
+
+    background:
+        var(--color-surface);
+
+    box-shadow:
+        var(--input-shadow-focus);
+}
+
+.btn-search {
+
+    position: absolute;
+
+    top: 50%;
+    right: 0.75rem;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+}
+
+.btn-search img {
+
+    width: 18px;
+    height: 18px;
+
+    object-fit: contain;
+}
+
+/* =========================================================
+   HEADER ICONS
+========================================================= */
+
+.header-icons {
+
+    display: flex;
+    align-items: center;
+
+    gap: 1rem;
+
+    margin-left: auto;
+}
+
+.header-icons a {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-icons a img {
+
+    width: 36px;
+    height: 36px;
+}
+
+.icon-avatar {
+
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border:
+        2px solid var(--color-border);
+}
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+.main {
+
+    flex: 1;
+
+    padding:
+        140px 1.25rem 60px;
+}
+
+/* =========================================================
+   TÍTULO
+========================================================= */
+
+.titulo {
+
+    margin-bottom: 3rem;
+
+    text-align: center;
+
+    font-size:
+        clamp(2rem, 5vw, 3rem);
+
+    font-weight: 700;
+
+    color:
+        var(--color-primary);
+}
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.card {
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    gap: 3rem;
+
+    padding: 3rem;
+
+    border-radius: 18px;
+
+    background-color:
+        var(--color-surface);
+
+    box-shadow:
+        var(--shadow-default);
+}
+
+/* =========================================================
+   PERFIL
+========================================================= */
+
+.perfil {
+
+    width: 280px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+.perfil img {
+
+    width: 200px;
+    height: 200px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+.nome-usuario {
+
+    margin-top: 1.25rem;
+
+    color:
+        var(--color-primary);
+}
+
+.tipo-usuario {
+
+    margin-top: 0.375rem;
+
+    color:
+        var(--color-text-muted);
+}
+
+/* =========================================================
+   DADOS
+========================================================= */
+
+.dados {
+    flex: 1;
+}
+
+.dados h2 {
+
+    margin-bottom: 1.875rem;
+
+    font-size: 2.2rem;
+
+    color:
+        var(--color-primary);
+}
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.form {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 1.125rem;
+    border-radius: 12px;
+}
+
+.form[hidden] {
+    display: none !important;
+}
+
+.full {
+    grid-column: span 2;
+}
+
+.form-group {
+
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label,
+.titulo-radio {
+
+    margin-bottom: 0.375rem;
+
+    font-size: 0.875rem;
+    font-weight: 600;
+
+    color: #374151;
+}
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.form-group input,
+.form-group select {
+
+    min-height: 48px;
+
+    padding: 0.75rem;
+
+    border:
+        var(--input-border);
+
+    border-radius: 12px;
+
+    background-color:
+        rgba(242, 238, 238, 0.8);
+
+    font-family:
+        var(--font-primary);
+
+    font-size: 0.95rem;
+
+    color:
+        var(--color-text);
+
+    transition:
+        border-color var(--transition-default),
+        background-color var(--transition-default),
+        box-shadow var(--transition-default);
+}
+
+.form-group input:focus-visible,
+.form-group select:focus-visible {
+
+    border:
+        var(--input-border-focus);
+
+    background-color:
+        var(--color-surface);
+
+    box-shadow:
+        var(--input-shadow-focus);
+}
+
+.form-group input:disabled,
+.form-group select:disabled {
+
+    opacity: 1;
+
+    cursor: default;
+
+    color:
+        var(--color-text-muted);
+}
+
+/* =========================================================
+   RADIO
+========================================================= */
+
+.radio-group {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 1rem;
+
+    margin-top: 0.25rem;
+}
+
+.radio-group label {
+
+    display: flex;
+    align-items: center;
+
+    gap: 0.375rem;
+}
+
+/* =========================================================
+   MENSAGEM
+========================================================= */
+
+.mensagem {
+
+    min-height: 24px;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* =========================================================
+   BOTÕES
+========================================================= */
+
+.acoes,
+.acoes-edicao {
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+}
+
+.acoes {
+    margin-top: 0.625rem;
+}
+
+.acoes-edicao {
+    margin-bottom: 1.875rem;
+}
+
+.btn-secundario,
+.btn-principal {
+
+    border: none;
+
+    padding:
+        0.875rem 1.25rem;
+
+    border-radius:
+        var(--radius-default);
+
+    font-family:
+        var(--font-primary);
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--transition-default),
+        transform var(--transition-default);
+}
+
+.btn-secundario {
+
+    border-radius: 12px;
+
+    background-color:
+        var(--color-primary);
+
+    color:
+        var(--color-text-light);
+}
+
+.btn-secundario:hover {
+
+    background-color:
+        var(--color-primary-hover);
+}
+
+.btn-principal {
+
+    border-radius: 12px;
+
+    background-color:
+        var(--color-secondary);
+
+    color:
+        var(--color-text-light);
+}
+
+.btn-principal:hover {
+
+    background-color:
+        var(--color-secondary-hover);
+}
+
+.btn-secundario:active,
+.btn-principal:active {
+
+    transform: scale(0.98);
+}
+
+/* =========================================================
+   FOTO
+========================================================= */
+
+.btn-foto {
+
+    margin-top: 1rem;
+
+    padding:
+        0.5rem 1rem;
+
+    border-radius: 20px;
+
+    background-color:
+        var(--color-secondary);
+
+    color:
+        var(--color-text-light);
+
+    font-size: 0.82rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--transition-default);
+}
+
+.btn-foto:hover {
+
+    background-color:
+        var(--color-secondary-hover);
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+    margin-top: auto;
+}
+
+.box-footer {
+
+    min-height: 56px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color:
+        var(--color-primary);
+}
+
+.footer p {
+
+    color:
+        var(--color-text-light);
+
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    .card {
+
+        flex-direction: column;
+
+        padding: 2rem;
+    }
+
+    .perfil {
+
+        width: 100%;
+    }
+
+    .form {
+
+        grid-template-columns: 1fr;
+    }
+
+    .full {
+        grid-column: span 1;
+    }
+
+    .titulo {
+
+        font-size: 2.5rem;
+    }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .nav {
+
+        flex-wrap: wrap;
+
+        min-height: auto;
+
+        padding: 0.75rem 1rem;
+    }
+
+    .logoManut {
+
+        width: 170px;
+    }
+
+    .search {
+
+        order: 3;
+
+        max-width: 100%;
+    }
+
+    .header-icons {
+
+        margin-left: auto;
+    }
+
+    .main {
+
+        padding-top: 180px;
+    }
+
+    .titulo {
+
+        margin-bottom: 2.5rem;
+
+        font-size: 2rem;
+    }
+
+    .card {
+
+        gap: 1.5rem;
+
+        padding: 1.25rem;
+    }
+
+    .perfil img {
+
+        width: 130px;
+        height: 130px;
+    }
+
+    .dados h2 {
+
+        font-size: 1.75rem;
+    }
+
+    .form {
+
+        grid-template-columns: 1fr;
+    }
+
+    .full {
+        grid-column: span 1;
+    }
+
+    .acoes {
+
+        flex-direction: column;
+    }
+
+    .btn-secundario,
+    .btn-principal {
+
+        width: 100%;
+    }
+
+    .dropdown {
+
+        width: 200px;
+
+        top: 56px;
+    }
+}

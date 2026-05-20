@@ -1,0 +1,309 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIÁVEIS */
+:root {
+
+    --color-primary: #034977;
+
+    --color-secondary: #F47A20;
+
+    --color-background: #eef2f6;
+
+    --color-surface: #FFFFFF;
+
+    --color-border: #e5e5e5;
+
+    --color-text-light: #FFFFFF;
+
+    /* FOCUS CONSISTENTE */
+    --color-focus:
+        rgba(3, 73, 119, 0.18);
+
+    --font-primary:
+        'Inter',
+        sans-serif;
+
+    --transition-default:
+        0.3s ease;
+
+    --radius-default: 12px;
+}
+
+/* BODY */
+body {
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family:
+        var(--font-primary);
+
+    background:
+        var(--color-background);
+
+    line-height: 1.5;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    padding: 1rem 2rem;
+
+    background-color:
+        var(--color-surface);
+
+    border-bottom:
+        1px solid var(--color-border);
+
+    position: relative;
+
+    z-index: 10;
+}
+
+/* MAIN */
+
+main {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 2rem 1rem;
+}
+
+/* SECTION */
+
+.tipo-usuario {
+
+    width: 100%;
+
+    max-width: 540px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+/* TÍTULO */
+
+.tipo-usuario h1 {
+
+    width: 100%;
+
+    margin-bottom: 3rem;
+
+    text-align: center;
+
+    font-size: 3.5rem;
+
+    font-weight: 700;
+
+    line-height: 1.1;
+
+    color:
+        var(--color-primary);
+}
+
+/* NAVEGAÇÃO */
+
+.opcoes-usuario {
+
+    width: 100%;
+
+    max-width: 460px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2.5rem;
+}
+
+/* BOTÕES */
+
+.button {
+
+    width: 100%;
+
+    min-height: 70px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 2rem 1.5rem;
+
+    /* AZUL COMO BASE */
+    background-color:
+        var(--color-primary);
+
+    border: none;
+
+    border-radius:
+        var(--radius-default);
+
+    text-decoration: none;
+
+    font-size:
+        clamp(1.1rem, 3vw, 2rem);
+
+    font-weight: 700;
+
+    color:
+        var(--color-text-light);
+
+    transition:
+        background-color var(--transition-default),
+        transform var(--transition-default),
+        box-shadow var(--transition-default);
+}
+
+/* HOVER */
+
+.button:hover {
+
+    /* LARANJA COMO DESTAQUE */
+    background-color:
+        var(--color-secondary);
+
+    transform:
+        translateY(-2px);
+}
+
+/* FOCUS */
+
+.button:focus-visible {
+
+    outline: none;
+
+    box-shadow:
+        0 0 0 4px var(--color-focus);
+}
+
+/* ACTIVE */
+
+.button:active {
+
+    transform: scale(0.98);
+}
+
+/* FOOTER */
+
+.footer {
+
+    margin-top: auto;
+}
+
+.box-footer {
+
+    min-height: 56px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 1rem;
+
+    background-color:
+        var(--color-primary);
+}
+
+.footer p {
+
+    text-align: center;
+
+    font-size: 0.875rem;
+
+    font-weight: 600;
+
+    color:
+        var(--color-text-light);
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1024px) {
+
+    .tipo-usuario h1 {
+
+        margin-bottom: 2.5rem;
+    }
+
+    .button {
+
+        min-height: 68px;
+    }
+}
+
+/* ================= CELULAR ================= */
+
+@media (max-width: 600px) {
+
+    .header {
+
+        padding: 1rem;
+    }
+
+    main {
+
+        align-items: center;
+
+        padding: 2rem 1rem;
+    }
+
+    .tipo-usuario {
+
+        width: 100%;
+    }
+
+    .tipo-usuario h1 {
+
+        margin-bottom: 2rem;
+
+        font-size: 2.2rem;
+    }
+
+    .opcoes-usuario {
+
+        width: 100%;
+    }
+
+    .button {
+
+        min-height: 64px;
+
+        padding: 1rem;
+
+        font-size: 1.1rem;
+    }
+
+    .footer p {
+
+        font-size: 0.75rem;
+    }
+}
